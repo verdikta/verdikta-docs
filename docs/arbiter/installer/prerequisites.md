@@ -35,7 +35,7 @@
 
 ### Wallet Setup
 - Private key with sufficient funds
-- Base Sepolia ETH for gas fees
+- ETH for gas fees on your target network (Base Mainnet or Base Sepolia)
 - wVDKA for the registration stake (100 per job by default); no LINK is needed, fees are paid in ETH
 
 ## Network Configuration
